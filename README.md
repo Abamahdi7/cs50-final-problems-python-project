@@ -1,5 +1,5 @@
 # Guess the Number
-#### Video Demo: prv
+
 #### Description:
 
 "Guess the Number" is a simple Python-based terminal game developed as the final project for CS50P (Introduction to Programming with Python).
